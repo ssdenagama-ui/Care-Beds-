@@ -1,0 +1,37 @@
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp"
+    android:background="@color/white">
+
+    <ImageView
+        android:id="@+id/logoImage"
+        android:layout_width="200dp"
+        android:layout_height="200dp"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="50dp"
+        android:src="@drawable/mainpic"/>
+
+    <!-- Title -->
+    <TextView
+        android:id="@+id/userPanelTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:layout_centerHorizontal="true"
+        android:text="User Panel"
+        android:layout_below="@id/logoImage"
+        android:textColor="@color/aqua"
+        android:textSize="30sp"
+        android:textStyle="bold" />
+
+    <!-- RecyclerView for Hospital List -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/hospitalRecyclerView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_below="@id/userPanelTitle"
+        android:layout_marginTop="20dp"
+        android:padding="8dp"
+        android:clipToPadding="false" />
+</RelativeLayout>

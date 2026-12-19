@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:background="@color/white">
+
+    <!-- Hospital Icon -->
+    <ImageView
+        android:id="@+id/hospital_icon"
+        android:layout_width="200dp"
+        android:layout_height="200dp"
+        android:src="@drawable/mainpic"
+        android:layout_marginBottom="10dp"
+        />
+
+    <!-- Hospital Name -->
+    <TextView
+        android:id="@+id/hospitalName"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Hospital Name"
+        android:textColor="@color/aqua"
+        android:textSize="20sp"
+        android:layout_marginBottom="8dp" />
+
+    <!-- Available Beds -->
+    <TextView
+        android:id="@+id/availableBeds"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Available Beds"
+        android:textColor="@color/aqua"
+        android:textSize="16sp"
+        android:layout_marginBottom="4dp" />
+
+    <!-- Booked Beds -->
+    <TextView
+        android:id="@+id/bookedBeds"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Booked Beds"
+        android:textColor="@color/aqua"
+        android:textSize="16sp"
+        android:layout_marginBottom="16dp" />
+
+    <!-- Buttons -->
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btnBookBed"
+            android:layout_width="200dp"
+            android:layout_height="60dp"
+            android:text="Book Bed"
+            android:textStyle="bold"
+            android:backgroundTint="#2B3F56"
+            android:fontFamily="@font/fira_sans_bold"
+            android:background="@drawable/blue_button_background"
+            android:textSize="24sp"
+            android:layout_marginTop="24dp" />
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btnVacantBed"
+            android:layout_width="200dp"
+            android:layout_height="60dp"
+            android:text="Vacant Bed"
+            android:textStyle="bold"
+            android:backgroundTint="#2B3F56"
+            android:fontFamily="@font/fira_sans_bold"
+            android:background="@drawable/blue_button_background"
+            android:textSize="24sp"
+            android:layout_marginTop="24dp" />
+
+    </LinearLayout>
+</LinearLayout>

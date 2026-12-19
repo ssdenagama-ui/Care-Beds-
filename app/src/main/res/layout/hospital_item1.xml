@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="#ffffff"
+    android:layout_marginBottom="8dp">
+
+    <TextView
+        android:id="@+id/hospitalName"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Hospital Name"
+        android:textSize="18sp"
+        android:textColor="#000000" />
+
+    <TextView
+        android:id="@+id/availableBeds"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Available Beds"
+        android:textSize="14sp"
+        android:textColor="#555555" />
+    <TextView
+        android:id="@+id/vacantBeds"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Booked Beds"
+        android:textSize="14sp"
+        android:textColor="#555555" />
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/btnBookBed"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:backgroundTint="#2B3F56"
+        android:background="@drawable/blue_button_background"
+        android:text="Book Bed"
+        android:textColor="#FFFFFF" />
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/btnVacantBed"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:backgroundTint="#2B3F56"
+        android:background="@drawable/blue_button_background"
+        android:text="Vacant Bed"
+        android:textColor="#FFFFFF" />
+</LinearLayout>

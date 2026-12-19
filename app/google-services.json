@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "4971063328",
+    "project_id": "carebed-f18b9",
+    "storage_bucket": "carebed-f18b9.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:4971063328:android:d939b4bdc80cd9e01f3445",
+        "android_client_info": {
+          "package_name": "com.example.carebed"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCv35AGdN9YI1N04afKt-hjgvXIyw2daPU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

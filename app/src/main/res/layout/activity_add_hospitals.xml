@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white"
+    android:padding="16dp">
+
+    <!-- Logo -->
+    <ImageView
+        android:id="@+id/logoImage"
+        android:layout_width="200dp"
+        android:layout_height="200dp"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="50dp"
+        android:src="@drawable/mainpic" />
+
+    <!-- Title -->
+    <TextView
+        android:id="@+id/hospitalPanelText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/logoImage"
+        android:layout_marginTop="10dp"
+        android:layout_centerHorizontal="true"
+        android:text="Admin Panel"
+        android:textColor="@color/aqua"
+        android:textSize="30sp"
+        android:textStyle="bold" />
+
+    <!-- Hospital Name Input -->
+    <EditText
+        android:id="@+id/hospitalNameInput"
+        android:layout_width="match_parent"
+        android:layout_height="57dp"
+        android:layout_below="@id/hospitalPanelText"
+        android:layout_marginLeft="20dp"
+        android:layout_marginTop="32dp"
+        android:layout_marginRight="20dp"
+        android:background="@drawable/edittextshape"
+        android:drawablePadding="15dp"
+        android:elevation="2dp"
+        android:textColorHint="@color/aqua"
+        android:inputType="text"
+        android:outlineSpotShadowColor="@color/aqua"
+        android:paddingLeft="15dp"
+        android:layout_marginBottom="10dp"
+        android:hint="Enter Hospital Name"
+        android:padding="12dp"
+
+         />
+
+    <!-- Hospital Location Input -->
+    <EditText
+        android:id="@+id/hospitalLocationInput"
+        android:layout_width="match_parent"
+        android:layout_height="57dp"
+        android:layout_below="@id/hospitalNameInput"
+        android:layout_marginLeft="20dp"
+        android:layout_marginTop="32dp"
+        android:layout_marginRight="20dp"
+        android:textColorHint="@color/aqua"
+        android:background="@drawable/edittextshape"
+        android:drawablePadding="15dp"
+        android:elevation="2dp"
+        android:inputType="text"
+        android:outlineSpotShadowColor="@color/aqua"
+        android:paddingLeft="15dp"
+        android:layout_marginBottom="10dp"
+        android:hint="Enter Hospital Location"
+        android:padding="12dp" />
+
+    <!-- Number of Beds Input -->
+    <EditText
+        android:id="@+id/hospitalBedsInput"
+        android:layout_width="match_parent"
+        android:layout_height="57dp"
+        android:layout_below="@id/hospitalLocationInput"
+        android:layout_marginLeft="20dp"
+        android:layout_marginTop="32dp"
+        android:textColorHint="@color/aqua"
+        android:layout_marginRight="20dp"
+        android:background="@drawable/edittextshape"
+        android:drawablePadding="15dp"
+        android:elevation="2dp"
+        android:inputType="text"
+        android:outlineSpotShadowColor="@color/aqua"
+        android:paddingLeft="15dp"
+        android:layout_marginBottom="10dp"
+        android:hint="Enter No of Beds"
+        android:padding="12dp" />
+
+    <!-- OK Button -->
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/btnAddHospital"
+        android:layout_width="250dp"
+        android:layout_height="60dp"
+        android:layout_below="@id/hospitalBedsInput"
+        android:layout_centerHorizontal="true"
+        android:backgroundTint="#2B3F56"
+        android:textStyle="bold"
+        android:fontFamily="@font/fira_sans_bold"
+        android:background="@drawable/blue_button_background"
+        android:text="OK"
+         />
+</RelativeLayout>
